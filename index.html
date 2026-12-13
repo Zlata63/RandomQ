@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RandomQ — Get to Know Each Other</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Декоративные элементы фона -->
+    <div class="decorations">
+
+        <svg class="background-lines"
+             viewBox="0 0 1440 1100"
+             preserveAspectRatio="none">
+
+            <path d="M -80 40 C 100 0, 170 30, 250 120
+                     S 300 210, 210 270"/>
+
+            <path d="M 1480 80 C 1330 90, 1320 210, 1190 270
+                     S 1050 340, 950 330"/>
+
+            <path d="M -50 760 C 80 620, 150 650, 140 790
+                     S 40 900, -20 970"/>
+
+            <path d="M 1480 720 C 1320 650, 1270 760, 1320 900
+                     S 1400 1040, 1500 1080"/>
+
+            <path d="M -30 1030 C 100 950, 190 1040, 250 960
+                     S 300 850, 220 820"/>
+
+        </svg>
+
+        <span class="star star-1">✦</span>
+        <span class="star star-2">✦</span>
+        <span class="star star-3">✦</span>
+        <span class="star star-4">✧</span>
+        <span class="star star-5">✦</span>
+        <span class="star star-6">✧</span>
+        <span class="star star-7">✦</span>
+        <span class="star star-8">✧</span>
+        <span class="star star-9">✦</span>
+        <span class="star star-10">✧</span>
+
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header" id="home">
+
+        <a href="#home" class="logo">
+            <span class="logo-star">✧</span>
+            Random<span>Q.</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="#home" class="active">Главная</a>
+            <a href="#categories">Категории</a>
+            <a href="#about">О проекте</a>
+        </nav>
+
+    </header>
+
+    <!-- Главная часть -->
+    <main>
+
+        <section class="hero">
+
+            <div class="label">
+                <span>✧</span> Question Generator
+            </div>
+
+            <h1>
+                Get to Know Each Other
+            </h1>
+
+            <p class="subtitle">
+                Интересные вопросы для общения, новых открытий и душевных разговоров
+            </p>
+
+            <!-- Карточка с вопросом -->
+            <div class="question-card">
+
+                <div class="question-icon">
+                    <svg viewBox="0 0 64 64"
+                         width="54"
+                         height="54"
+                         fill="none"
+                         stroke="#d71946"
+                         stroke-width="3.5"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M32 7
+                                 C17 7 6 17 6 30
+                                 C6 43 17 52 32 52
+                                 C36 52 40 51 44 49
+                                 L57 56
+                                 L54 42
+                                 C58 38 59 34 59 30
+                                 C59 17 47 7 32 7Z"/>
+
+                        <circle cx="21" cy="30" r="2" fill="#d71946"/>
+                        <circle cx="32" cy="30" r="2" fill="#d71946"/>
+                        <circle cx="43" cy="30" r="2" fill="#d71946"/>
+
+                    </svg>
+                </div>
+
+                <h2 id="question">
+                    Если бы ты мог прожить один день
+                    в любой эпохе, какую бы выбрал?
+                </h2>
+
+                <div class="question-actions">
+
+                    <button id="generate-btn">
+                        ⇄ &nbsp; Другой вопрос
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Категории вопросов -->
+        <section class="categories" id="categories">
+
+            <h2>Выбери категорию</h2>
+
+            <div class="category-list">
+
+                <button class="category active">♧ &nbsp; Друзья</button>
+                <button class="category">♡ &nbsp; Отношения</button>
+                <button class="category">♧ &nbsp; Философия</button>
+                <button class="category">☻ &nbsp; Весёлые</button>
+                <button class="category">☆ &nbsp; Интересные</button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Информация о проекте -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <span class="about-label">ABOUT RANDOMQ</span>
+
+            <h2>More Than Just Questions</h2>
+
+            <p>
+                RandomQ помогает находить интересные вопросы,
+                начинать разговоры и узнавать друг друга лучше.
+            </p>
+
+            <p>
+                Иногда один вопрос может стать началом
+                удивительной беседы.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer>
+
+        <span>RandomQ.</span> — вопросы, которые вдохновляют ✨
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

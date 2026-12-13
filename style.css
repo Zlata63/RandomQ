@@ -1,0 +1,502 @@
+
+/* ===== ОСНОВА САЙТА ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7f9;
+    color: #28151b;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* ===== ДЕКОРАТИВНЫЙ ФОН ===== */
+
+.decorations {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.background-lines {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #ffb6ca;
+    stroke-width: 2;
+    pointer-events: none;
+}
+
+/* ===== ЗВЁЗДОЧКИ ===== */
+
+.star {
+    position: absolute;
+    color: #ed3767;
+    z-index: 0;
+}
+
+.star-1 {
+    top: 265px;
+    left: 14%;
+    font-size: 30px;
+}
+
+.star-2 {
+    top: 170px;
+    right: 8%;
+    font-size: 95px;
+}
+
+.star-3 {
+    top: 635px;
+    left: 8%;
+    font-size: 85px;
+}
+
+.star-4 {
+    top: 320px;
+    left: 11%;
+    font-size: 28px;
+}
+
+.star-5 {
+    top: 680px;
+    right: 8%;
+    font-size: 35px;
+}
+
+.star-6 {
+    top: 745px;
+    left: 6%;
+    font-size: 30px;
+}
+
+.star-7 {
+    top: 350px;
+    right: 18%;
+    font-size: 25px;
+}
+
+.star-8 {
+    top: 550px;
+    left: 5%;
+    font-size: 35px;
+}
+
+.star-9 {
+    top: 800px;
+    right: 20%;
+    font-size: 30px;
+}
+
+.star-10 {
+    top: 450px;
+    right: 5%;
+    font-size: 22px;
+}
+
+/* ===== ШАПКА ===== */
+
+.header {
+    height: 86px;
+    padding: 0 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.65);
+    border-bottom: 1px solid #ffe3ea;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 34px;
+    font-weight: bold;
+    color: #28151b;
+}
+
+.logo span:last-child {
+    color: #d71946;
+}
+
+.logo-star {
+    color: #d71946;
+    margin-right: 12px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #28151b;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: 0.25s;
+}
+
+.navigation a:hover {
+    background: #fff0f4;
+    color: #bd193f;
+}
+
+.navigation a.active {
+    background: #ffe3eb;
+    color: #bd193f;
+}
+
+/* ===== ГЛАВНЫЙ ЭКРАН ===== */
+
+.hero {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 42px 20px 25px;
+
+    background:
+        radial-gradient(
+            ellipse at 0% 0%,
+            rgba(255,199,218,0.75) 0%,
+            transparent 27%
+        ),
+        radial-gradient(
+            ellipse at 100% 65%,
+            rgba(255,220,232,0.8) 0%,
+            transparent 28%
+        );
+}
+
+.label {
+    display: inline-block;
+    background: #ffe6ed;
+    color: #9e1836;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.label span {
+    color: #d71946;
+    margin-right: 8px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 4vw, 64px);
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.hero h1 span {
+    color: #d71946;
+}
+
+.subtitle {
+    color: #655b60;
+    font-size: 20px;
+    margin-bottom: 48px;
+}
+
+/* ===== КАРТОЧКА ВОПРОСА ===== */
+
+.question-card {
+    position: relative;
+    background: rgba(255,255,255,0.92);
+    max-width: 1000px;
+    min-height: 328px;
+    margin: auto;
+    padding: 30px 45px;
+    border-radius: 55px;
+    border: 1px solid white;
+    box-shadow: 0 18px 45px rgba(220,55,100,0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.question-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 23px 50px rgba(220,55,100,0.15);
+}
+
+.question-icon {
+    font-size: 48px;
+    color: #d71946;
+    margin-bottom: 20px;
+}
+
+.question-card h2 {
+    max-width: 750px;
+    font-size: 34px;
+    line-height: 1.35;
+    margin-bottom: 40px;
+}
+
+.question-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+#generate-btn {
+    background: linear-gradient(110deg, #ed2858, #c90d3b);
+    color: white;
+    padding: 19px 65px;
+    border-radius: 35px;
+    font-size: 21px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(210,20,65,0.15);
+    transition: 0.25s;
+}
+
+#generate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(210,20,65,0.25);
+}
+
+#generate-btn:active {
+    transform: scale(0.97);
+}
+
+/* ===== КАТЕГОРИИ ===== */
+
+.categories {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 15px 20px 35px;
+}
+
+.categories h2 {
+    font-size: 25px;
+    color: #655b60;
+    font-weight: normal;
+    margin-bottom: 23px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.category {
+    background: white;
+    border: 1px solid #fff0f4;
+    padding: 17px 30px;
+    border-radius: 35px;
+    color: #28151b;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(200,40,80,0.05);
+    transition: all 0.3s ease;
+}
+
+.category.active {
+    background: #ffdae5;
+    color: #bd193f;
+    border-color: #ffc5d5;
+    box-shadow: 0 6px 18px rgba(200,40,80,0.12);
+}
+
+.category:hover {
+    background: #ffe8ee;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(200,40,80,0.12);
+}
+
+.category:active {
+    transform: scale(0.97);
+}
+
+/* ===== ПОДВАЛ ===== */
+
+footer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 5px 20px 35px;
+    color: #655b60;
+    font-size: 19px;
+}
+
+footer span {
+    color: #d71946;
+    font-weight: bold;
+}
+
+/* ===== ТЕЛЕФОНЫ ===== */
+
+@media (max-width: 700px) {
+
+    .header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .navigation {
+        gap: 4px;
+        flex-wrap: wrap;
+    }
+
+    .navigation a {
+        font-size: 14px;
+        padding: 9px;
+    }
+
+    .hero {
+        padding-top: 40px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .question-card {
+        min-height: 300px;
+        padding: 40px 20px;
+        border-radius: 30px;
+    }
+
+    .question-card h2 {
+        font-size: 23px;
+    }
+
+    #generate-btn {
+        padding: 16px 23px;
+        font-size: 16px;
+    }
+
+    .category {
+        font-size: 15px;
+        padding: 13px 18px;
+    }
+
+    .star-2 {
+        font-size: 55px;
+    }
+}
+
+/* ===== О ПРОЕКТЕ ===== */
+
+.about-section {
+    position: relative;
+    z-index: 1;
+    padding: 75px 20px;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at 0% 50%,
+            rgba(255, 199, 218, 0.55),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 100% 50%,
+            rgba(255, 220, 232, 0.65),
+            transparent 35%
+        );
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 45px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid white;
+    border-radius: 35px;
+    box-shadow: 0 15px 40px rgba(220, 55, 100, 0.08);
+}
+
+.about-label {
+    display: inline-block;
+    color: #bd193f;
+    background: #ffe6ed;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    margin-bottom: 22px;
+}
+
+.about-content p {
+    color: #655b60;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 700px) {
+    .about-section {
+        padding: 45px 20px;
+    }
+
+    .about-content {
+        padding: 30px 20px;
+    }
+
+    .about-content h2 {
+        font-size: 27px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 30px;
+}
+
+/* Плавная навигация */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Отступ при переходе к разделам */
+#categories,
+#about {
+    scroll-margin-top: 25px;
+}
+
+/* Разделяем категории и информацию о проекте */
+.about-section {
+    margin-top: 80px;
+}
